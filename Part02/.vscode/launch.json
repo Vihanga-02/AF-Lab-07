@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-Lab07Application<lab07>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.lab07.Lab07Application",
+            "projectName": "lab07",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
